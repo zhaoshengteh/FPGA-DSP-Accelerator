@@ -1,0 +1,22 @@
+name: DSP FIR Accelerator CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog verilator yosys python3-numpy python3-scipy python3-matplotlib
+      - name: Verilator Lint
+        run: make lint
+      - name: Run Python DSP Golden Verification & Plots
+        run: make sim
+      - name: Yosys Synthesis Check
+        run: make yosys

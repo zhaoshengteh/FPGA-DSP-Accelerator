@@ -1,0 +1,9 @@
+build_quartus*/
+results/*.vvp
+results/vec_*.txt
+results/coeffs_*.txt
+results/rtl_noisy.txt
+*.log
+*.jou
+__pycache__/
+*.pyc
