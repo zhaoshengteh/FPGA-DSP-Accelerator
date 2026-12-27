@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Sun Dec 27 15:21:18 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : fir_pipe
+Top-level Entity Name : fir_pipe_axis
+Family : Cyclone IV E
+Total logic elements : 1,559
+    Total combinational functions : 1,316
+    Dedicated logic registers : 903
+Total registers : 903
+Total pins : 62
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 32
+Total PLLs : 0

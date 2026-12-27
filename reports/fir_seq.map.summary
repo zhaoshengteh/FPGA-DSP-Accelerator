@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Sun Dec 27 15:20:08 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : fir_seq
+Top-level Entity Name : fir_seq_axis
+Family : Cyclone IV E
+Total logic elements : 960
+    Total combinational functions : 461
+    Dedicated logic registers : 580
+Total registers : 580
+Total pins : 62
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 2
+Total PLLs : 0

@@ -1,0 +1,14 @@
+{
+  "n_taps": 16,
+  "fs_hz": 100000.0,
+  "fc_hz": 12000.0,
+  "max_lsb_error": 0,
+  "snr_in_db": 4.72,
+  "snr_out_db": 20.33,
+  "snr_gain_db": 15.61,
+  "seq_cycles_256": 4609,
+  "pipe_cycles_256": 258,
+  "sim_speedup": 17.86,
+  "pass_cnt": 1601,
+  "fail_cnt": 0
+}

@@ -1,0 +1,5 @@
+# Resume Bullet Points — FPGA DSP Accelerator (Fixed-Point FIR)
+
+- Designed and verified two parameterized Q1.15 fixed-point AXI4-Stream FIR filter architectures in SystemVerilog (`fir_seq_axis` single-MAC and `fir_pipe_axis` transposed-form parallel systolic) featuring 40-bit guard-bit accumulation, round-half-up quantization, symmetric saturation, and runtime-configurable coefficients.
+- Built a Python/SciPy DSP golden model and automated verification suite validating 0-LSB bit-exact RTL agreement across 1,601 checks (impulse, step, noisy sinusoid achieving +15.61 dB SNR gain, randomized AXI-Stream backpressure, and saturation stress) with zero Verilator `-Wall` lint warnings.
+- Benchmarked both 16-tap FIR architectures through Intel Quartus Prime 18.1 place-and-route on Cyclone IV E (`EP4CE115F29C7`), demonstrating that the pipelined transposed design eliminates input-mux bottlenecks to reach 110.29 MHz (+0.933 ns slack @ 100 MHz, 1,318 LEs, 32 9-bit DSPs) and 110.29 MSPS—a 24.2× measured FPGA throughput gain over the sequential baseline (81.99 MHz, 4.56 MSPS, 715 LEs, 2 DSPs).
